@@ -1,4 +1,4 @@
-const nameInput = document.getElementById('search2');
+    const nameInput = document.getElementById('search2');
     const nameBtn = document.getElementById('btn2');
     
     nameBtn.addEventListener("click", () => {
@@ -13,5 +13,5 @@ const nameInput = document.getElementById('search2');
       nameInput.disabled = true;
       nameBtn.disabled = true;
 
-      window.location.href = "./index2.html";
+      window.location.href = "../Asset/pages/index2.html";
     });
