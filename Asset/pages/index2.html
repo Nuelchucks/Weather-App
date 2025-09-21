@@ -12,13 +12,19 @@
     <div class="container d-flex flex-column justify-content-center align-items-center min-vh-100">
         <form class="p-4 rounded-4 bg-light bg-opacity-75 shadow mb-4" style="max-width: 450px; width: 100%">
             <div class="mb-3 text-center">
-                <h2 class="fw-bold text-primary">Login</h2>
+                <h2 class="fw-bold text-primary">Login Form</h2>
             </div>
-            <div class="input-group">
-                <input type="text" class="form-control" id="loginName" placeholder="Enter name..." />
+            <div class="text-center">
+                <input type="text" class="form-control mb-2" id="loginName" placeholder="Enter name..." />
+                <input type="password" class="form-control mb-2" id="loginpwd" placeholder="Enter password..." />
+                <div class="d-flex justify-content-between">
                 <button type="button" class="btn btn-primary" id="loginBtn">
                     Login
                 </button>
+                <a href="#" id="forgotPwd" class="text-decoration-none text-danger small">
+                    Forgot Password?
+                </a>
+                </div>
             </div>
         </form>
     </div>
